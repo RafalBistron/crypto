@@ -53,7 +53,7 @@ To use this repository, follow these steps:
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/RafalBistron/cryptography
+   git clone https://github.com/RafalBistron/crypto
    ```
 
 2. Install the required dependencies. It is recommended to create a virtual environment:
